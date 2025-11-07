@@ -1,0 +1,193 @@
+:root{
+    --theme-color:#FF9F67;
+    --purple:#AE59FF;
+    --bg-color:#6610f2;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: 'Mulish';
+}
+h1,h2,h3,h4,h5,h6{
+    font-family: 'Josefin Sans';
+}
+a{
+    color: white;
+    text-decoration: none;
+    display: inline-block;
+}
+li{
+    list-style: none;
+}
+/* header  */
+
+.header-btn .btn:first-child,.banner-content .btn,.card .btn a{
+    background-color: var(--theme-color);
+    padding: 10px 30px;
+}
+.header-btn .btn:last-child{
+    padding:10px 30px ;
+}
+.header-btn .btn:first-child::after,.header-btn .btn:last-child::after,.banner-content .btn::after{
+    content:"";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: var(--purple);
+    transform: translateX(-100%);
+    transition: all 0.2s ease-in;
+    z-index: -1;
+}
+.header-btn .btn:first-child:hover::after,.header-btn .btn:last-child:hover::after,.banner-content .btn:hover::after{
+    transform: translateX(0);
+   
+}
+
+.header-btn .btn:last-child:hover,.card-body.btn:hover{
+    border: 1px solid transparent !important;
+}
+.header-btn .btn:last-child::after{
+    background-color: var(--theme-color);
+}
+
+/* banner  */
+.banner{
+    background-image: url(../images/h1_hero.png);
+    width: 100%;
+    height: 100vh;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.banner-content{
+    font-size: 18px;
+}
+/* features  */
+.features-item{
+    transform: translateY(-60px);
+}
+/* courses card  */
+.rating i,.rating p span{
+    color: var(--theme-color);
+}
+/* sbuject img  */
+.subject-img1,.subject-img2,.subject-img3,.subject-img4,
+.subject-img5,.subject-img6,.subject-img7,.subject-img8{
+    background-image: url(../images/s1.webp);
+    width: 100%;
+    height: 180px;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+.subject-img2{
+     background-image: url(../images/s2.webp);
+}
+.subject-img3{
+     background-image: url(../images/s3.webp);
+}
+.subject-img4{
+     background-image: url(../images/s4.webp);
+}
+.subject-img5{
+     background-image: url(../images/s5.webp);
+}
+.subject-img6{
+     background-image: url(../images/s6.webp);
+}
+.subject-img7{
+     background-image: url(../images/s7.webp);
+}
+.subject-img8{
+     background-image: url(../images/s8.webp);
+}
+
+.subject-img1:hover .img-layer,.subject-img2:hover .img-layer,.subject-img3:hover .img-layer,
+.subject-img4:hover .img-layer,.subject-img5:hover .img-layer,.subject-img6:hover .img-layer,
+.subject-img7:hover .img-layer,.subject-img8:hover .img-layer{
+    background-color: #3141816e;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    transition: all 0.3s ease-in;
+}
+
+.subject-btn .btn::after{
+    content:"";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    transform: translateY(-100%);
+    transition: all 0.2s ease-in;
+    z-index: -1;
+}
+.subject-btn .btn:hover::after{
+    transform: translateY(0);
+}
+.subject-btn .btn:hover{
+    border: 1px solid transparent !important;
+    color: white;
+    
+}
+.subject-btn .btn::after{
+     background-color:var(--theme-color);
+    
+}
+.subject-btn .btn{
+    color:var(--theme-color);
+    border: 1px solid var(--theme-color);
+}
+
+
+/* learnere  */
+.learner-content ul li i{
+    color: var(--theme-color);
+}
+
+/* about  */
+.about-content .btn{
+    background-color: var(--theme-color);
+    padding: 10px 30px;
+}
+.about-content .btn::after{
+    content:"";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: var(--purple);
+    transform: translateX(-100%);
+    transition: all 0.2s ease-in;
+    z-index: -1;
+}
+.about-content .btn:hover::after{
+    transform: translateX(0);
+}
+
+/* footer  */
+footer{
+    background-color:#5129b4;
+}
+.footer-info ul li a{
+    width: 50px;
+    height: 50px;
+    background-color:#422390;
+    line-height: 50px;
+    border-radius: 30px ;
+
+}
+.footer-info ul li a:hover{
+    background-color: var(--purple);
+    transition: all 0.2s ease-in;
+}
